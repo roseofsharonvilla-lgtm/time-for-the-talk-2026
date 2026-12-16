@@ -1,0 +1,126 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Time for the Talk 2026 · Feedback &amp; Follow-Up</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script><style>
+:root{--m:#6b1a4b;--m2:#8e2a66;--gold:#d4883b;--bg:#f6f1f4;--ink:#2a1b24;--mute:#7a6872;--line:#eadde4;--ok:#1f7a4d;--okbg:#e6f5ec;--warn:#9a5b12;--warnbg:#fff3e2}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+.top{background:var(--m);color:#fff;padding:18px 22px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.top h1{font-family:Georgia,serif;font-size:22px;margin:0}.top .s{color:#f3dcb9;font-size:13px}
+.top .r{margin-left:auto;display:flex;gap:8px}
+.tabs{display:flex;gap:6px;padding:10px 16px;background:#fff;border-bottom:1px solid var(--line);overflow-x:auto;position:sticky;top:0;z-index:5}
+.tab{border:0;background:transparent;padding:10px 14px;border-radius:999px;font-weight:700;color:var(--mute);cursor:pointer;white-space:nowrap;font-size:14px}
+.tab.on{background:var(--m);color:#fff}
+.wrap{max-width:1200px;margin:0 auto;padding:18px 14px 50px}
+.card{background:#fff;border-radius:16px;padding:18px;margin-bottom:16px;box-shadow:0 2px 10px rgba(107,26,75,.07)}
+h2{font-family:Georgia,serif;color:var(--m);font-size:20px;margin:0 0 12px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:16px}
+.tile{background:#fff;border-radius:16px;padding:18px 14px;box-shadow:0 2px 10px rgba(107,26,75,.07);border-top:5px solid var(--gold)}
+.tile b{display:block;font-size:38px;color:var(--m);line-height:1.05}.tile span{font-size:13px;color:var(--mute);font-weight:600}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px}
+.chartbox{position:relative;height:260px}
+.btn{border:0;background:var(--gold);color:#fff;border-radius:999px;padding:10px 18px;font-weight:800;cursor:pointer;font-size:14px}
+.btn.alt{background:#fff;color:var(--m);border:2px solid var(--m)}.btn.sm{padding:7px 12px;font-size:13px}.btn.ghost{background:transparent;color:#fff;border:2px solid #e9c9db}
+.btn:disabled{opacity:.55}
+input,select,textarea{font:inherit;padding:10px;border:1px solid #d9c9d2;border-radius:10px;background:#fff;width:100%}
+textarea{min-height:80px}
+label.f{display:block;font-weight:700;font-size:13px;margin:10px 0 5px;color:var(--mute)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.chip{display:inline-block;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:800}
+.c-New{background:#fde7ef;color:#8e2a66}.c-Contacted{background:#e8eefc;color:#2a4ea0}.c-In{background:var(--warnbg);color:var(--warn)}.c-Helped{background:var(--okbg);color:var(--ok)}.c-No{background:#eee;color:#555}.c-Closed{background:#eee;color:#555}
+.fu{border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px}
+.fu h3{margin:0;font-size:17px}.fu .meta{font-size:13px;color:var(--mute);margin:4px 0 8px}
+.fu .help{background:var(--bg);border-radius:10px;padding:10px;font-size:14px;line-height:1.5;margin-bottom:10px}
+.fu .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+a{color:var(--m2)}
+.resp{border-left:5px solid var(--gold);background:#fff;border-radius:12px;padding:14px;margin-bottom:10px;border:1px solid var(--line);border-left-width:5px}
+.resp .st{color:var(--gold);font-size:18px;letter-spacing:1px}
+.resp p{margin:6px 0;line-height:1.5;font-size:14px}.resp b{color:var(--m)}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--mute);font-size:12px;text-transform:uppercase;letter-spacing:.5px}
+.login{max-width:380px;margin:70px auto;text-align:center}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:12px 18px;border-radius:12px;display:none;z-index:50;font-weight:600}
+.recips{max-height:320px;overflow:auto;border:1px solid var(--line);border-radius:12px;padding:6px}
+.recips label{display:flex;gap:8px;align-items:center;padding:7px 8px;border-radius:8px;font-size:14px}.recips label:hover{background:var(--bg)}
+.recips input{width:18px;height:18px;accent-color:var(--m)}
+.muted{color:var(--mute);font-size:13px}
+iframe{width:100%;height:520px;border:1px solid var(--line);border-radius:12px;background:#fff}
+.copy{display:flex;gap:8px}.copy input{font-size:13px}
+.empty{color:var(--mute);text-align:center;padding:24px}
+</style></head><body>
+<div id="app"><div class="login card"><h2>Feedback &amp; Follow-Up</h2><p class="muted">Time for the Talk 2026 · Team login</p><label class="f">Password</label><input type="password" id="pw" onkeydown="if(event.key==='Enter')login()"><br><br><button class="btn" onclick="login()">Open</button><p class="muted" id="lmsg"></p></div></div>
+<div class="toast" id="toast"></div>
+<script>
+var API_URL="https://script.google.com/macros/s/AKfycbwZNQQWiSO9_HghzNSLu5IfebKHCzIpCceoCEmfaAMvFE7-eYZCSuxD7slN-TRd3hY6/exec";
+function api(fn,args){return fetch(API_URL,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({fn:fn,args:args||[]})}).then(function(r){return r.json()}).then(function(j){if(!j.ok)throw new Error(j.error);return j.result}).catch(function(e){throw new Error(e&&e.message&&!/Failed to fetch/.test(e.message)?e.message:"Could not reach the server. Check your connection and try again.")})}
+function $(id){return document.getElementById(id)}
+function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function toast(t){var e=$("toast");e.textContent=t;e.style.display="block";clearTimeout(toast.t);toast.t=setTimeout(function(){e.style.display="none"},3500)}
+var PW="",D=null,TAB="overview",CH=[],FUF="Open",RF="All",EM={aud:"Attendees",tpl:"",subject:"",body:"",sel:{}};
+try{PW=sessionStorage.getItem("tftt26")||""}catch(e){}
+if(PW)load();
+function login(){var p=$("pw").value;$("lmsg").textContent="Checking…";api("fbLogin",[p]).then(function(ok){if(!ok){$("lmsg").textContent="That password is not right.";return}PW=p;try{sessionStorage.setItem("tftt26",p)}catch(e){}load()}).catch(function(e){$("lmsg").textContent=e.message})}
+function logout(){PW="";try{sessionStorage.removeItem("tftt26")}catch(e){}location.reload()}
+function load(){api("fbAdmin",[PW]).then(function(d){D=d;draw()}).catch(function(e){if(/password/.test(e.message)){logout();return}toast(e.message)})}
+function go(t){TAB=t;draw();window.scrollTo(0,0)}
+function shell(inner){var t=[["overview","📊 Overview"],["follow","🤝 Follow-Ups"],["resp","💬 Responses"],["email","✉️ Send Survey & Emails"],["links","🔗 Contacts & Links"]];return '<div class="top"><div><h1>Feedback &amp; Follow-Up</h1><div class="s">'+esc(D.event.name)+' · '+esc(D.event.date)+'</div></div><div class="r"><button class="btn ghost sm" onclick="load()">↻ Refresh</button><a class="btn ghost sm" style="text-decoration:none" target="_blank" href="'+esc(D.sheet)+'">Open Sheet</a><button class="btn ghost sm" onclick="logout()">Log out</button></div></div><div class="tabs">'+t.map(function(x){return '<button class="tab'+(TAB===x[0]?" on":"")+'" onclick="go(\''+x[0]+'\')">'+x[1]+'</button>'}).join("")+'</div><div class="wrap">'+inner+'</div>'}
+function openFu(){return D.followups.filter(function(f){return /New|Contacted|In Progress/.test(f.Status||"New")})}
+function draw(){CH.forEach(function(c){c.destroy()});CH=[];var h=TAB==="overview"?overview():TAB==="follow"?follow():TAB==="resp"?responses():TAB==="email"?emailTab():links();$("app").innerHTML=shell(h);if(TAB==="overview")charts();if(TAB==="email"&&EM.tpl)fillTpl()}
+function overview(){
+var s=D.stats,c=D.contacts,sent=c.filter(function(x){return x["Survey Sent"]}).length,cb=s.comeBack||{},cbN=(cb.Yes||0)+(cb.Maybe||0)+(cb.No||0);
+var fo=openFu().length,helped=D.followups.filter(function(f){return f.Status==="Helped"}).length;
+var h='<div class="tiles">'+
+tile(s.total,"surveys returned")+tile(s.total?s.overall+" ★":"–","average overall rating")+tile(cbN?Math.round((cb.Yes||0)/cbN*100)+"%":"–","say they will come back")+tile(fo,"follow-ups still open")+tile(helped,"families helped")+tile(sent+" / "+c.length,"surveys sent")+'</div>';
+h+='<div class="grid2"><div class="card"><h2>Overall ratings</h2><div class="chartbox"><canvas id="c1"></canvas></div></div><div class="card"><h2>Who responded</h2><div class="chartbox"><canvas id="c2"></canvas></div></div><div class="card"><h2>Follow-up progress</h2><div class="chartbox"><canvas id="c3"></canvas></div></div><div class="card"><h2>What people need help with</h2><div class="chartbox"><canvas id="c4"></canvas></div></div></div>';
+h+='<div class="card"><h2>Ratings by group</h2><table><tr><th>Group</th><th>Responses</th><th>Overall</th><th>Their experience</th></tr>'+["Attendee","Vendor","Presenter"].map(function(k){return '<tr><td><b>'+k+'s</b></td><td>'+(s.byType[k]||0)+' of '+c.filter(function(x){return x.Type===k}).length+'</td><td>'+(s.overallByType[k]||"–")+'</td><td>'+(s.experienceByType[k]||"–")+'</td></tr>'}).join("")+'</table></div>';
+var hot=openFu().filter(function(f){return (f.Status||"New")==="New"}).slice(0,5);
+h+='<div class="card"><h2>Needs a call first</h2>'+(hot.length?hot.map(function(f){return '<p><span class="chip c-New">New</span> <b>'+esc(f.Name)+'</b> · '+contact(f)+'<br><span class="muted">'+esc(f["Help Needed"])+'</span></p>'}).join(""):'<p class="empty">Everyone has been reached. 💜</p>')+'<button class="btn sm" onclick="go(\'follow\')">Open Follow-Ups</button></div>';
+return h}
+function tile(n,l){return '<div class="tile"><b>'+esc(n)+'</b><span>'+esc(l)+'</span></div>'}
+function contact(f){var a=[];if(f.Phone)a.push('<a href="tel:'+esc(String(f.Phone).replace(/[^\d+]/g,""))+'">'+esc(f.Phone)+'</a>');if(f.Email)a.push('<a href="mailto:'+esc(f.Email)+'">'+esc(f.Email)+'</a>');return a.join(" · ")||'<span class="muted">no contact info yet</span>'}
+var PAL=["#6b1a4b","#d4883b","#a8457f","#3f7f6e","#c9a3b9","#e2b27a","#5b6fa8","#9aa5a0"];
+function charts(){if(!window.Chart)return;var s=D.stats;Chart.defaults.font.family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif";Chart.defaults.color="#7a6872";
+CH.push(new Chart($("c1"),{type:"bar",data:{labels:["1 ★","2 ★","3 ★","4 ★","5 ★"],datasets:[{data:s.stars,backgroundColor:["#c9a3b9","#c9a3b9","#e2b27a","#d4883b","#6b1a4b"],borderRadius:8}]},options:{maintainAspectRatio:false,plugins:{legend:{display:false}},scales:{y:{beginAtZero:true,ticks:{precision:0}},x:{grid:{display:false}}}}}));
+CH.push(new Chart($("c2"),{type:"doughnut",data:{labels:["Attendees","Vendors","Presenters"],datasets:[{data:[s.byType.Attendee,s.byType.Vendor,s.byType.Presenter],backgroundColor:PAL,borderWidth:2,borderColor:"#fff"}]},options:{maintainAspectRatio:false,cutout:"62%",plugins:{legend:{position:"bottom"}}}}));
+var st={};D.statuses.forEach(function(x){st[x]=0});D.followups.forEach(function(f){st[f.Status||"New"]=(st[f.Status||"New"]||0)+1});
+CH.push(new Chart($("c3"),{type:"doughnut",data:{labels:Object.keys(st),datasets:[{data:Object.values(st),backgroundColor:["#8e2a66","#5b6fa8","#d4883b","#1f7a4d","#9aa5a0","#c9c2c6"],borderWidth:2,borderColor:"#fff"}]},options:{maintainAspectRatio:false,cutout:"62%",plugins:{legend:{position:"bottom"}}}}));
+var hp=Object.entries(s.help||{}).sort(function(a,b){return b[1]-a[1]}).slice(0,8);
+CH.push(new Chart($("c4"),{type:"bar",data:{labels:hp.length?hp.map(function(x){return x[0].length>34?x[0].slice(0,32)+"…":x[0]}):["No requests yet"],datasets:[{data:hp.length?hp.map(function(x){return x[1]}):[0],backgroundColor:"#d4883b",borderRadius:8}]},options:{indexAxis:"y",maintainAspectRatio:false,plugins:{legend:{display:false}},scales:{x:{beginAtZero:true,ticks:{precision:0}},y:{grid:{display:false}}}}}))}
+function follow(){
+var L=D.followups.filter(function(f){var s=f.Status||"New";return FUF==="All"||(FUF==="Open"?/New|Contacted|In Progress/.test(s):s===FUF)});
+var h='<div class="card"><div class="row"><h2 style="margin:0">Follow-Ups</h2><span class="muted">'+openFu().length+' open · '+D.followups.length+' total</span><span style="margin-left:auto"></span>'+["Open","All"].concat(D.statuses).map(function(x){return '<button class="btn sm '+(FUF===x?"":"alt")+'" onclick="FUF=\''+x+'\';draw()">'+x+'</button>'}).join(" ")+'</div><p class="muted" style="margin-top:10px">Everyone who asked us to reach out lands here, from the 2026 guest survey and from the new feedback survey. Change the status as you go, and the date of last contact fills in on its own.</p><button class="btn sm" onclick="emailFu()">✉️ Email the people shown</button> <button class="btn sm alt" onclick="$(\'addFu\').style.display=\'block\'">+ Add someone</button>'+
+'<div id="addFu" style="display:none;margin-top:12px" class="fu"><div class="g"><div><label class="f">Name</label><input id="aN"></div><div><label class="f">Phone</label><input id="aP"></div><div><label class="f">Email</label><input id="aE"></div><div><label class="f">Assigned to</label><input id="aA"></div></div><label class="f">What they need</label><textarea id="aH"></textarea><br><button class="btn sm" onclick="addFu()">Save</button></div></div>';
+if(!L.length)h+='<div class="card empty">No follow-ups in this view.</div>';
+L.forEach(function(f){var id=f["FU ID"],s=f.Status||"New";h+='<div class="card fu"><div class="row"><h3>'+esc(f.Name)+'</h3><span class="chip c-'+esc(s.split(" ")[0])+'">'+esc(s)+'</span><span class="muted" style="margin-left:auto">'+esc(id)+' · '+esc(f.Source)+' · added '+esc(String(f["Added On"]).split(" ")[0])+'</span></div><div class="meta">'+contact(f)+(f["Best Way to Reach"]?' · prefers <b>'+esc(f["Best Way to Reach"])+'</b>':'')+(f["Last Contact"]?' · last contact '+esc(String(f["Last Contact"]).split(" ")[0]):'')+'</div><div class="help">'+esc(f["Help Needed"]||"No details given")+'</div><div class="g"><div><label class="f">Status</label><select id="s_'+id+'">'+D.statuses.map(function(x){return '<option'+(x===s?" selected":"")+'>'+x+'</option>'}).join("")+'</select></div><div><label class="f">Assigned to</label><input id="a_'+id+'" value="'+esc(f["Assigned To"])+'"></div><div><label class="f">Next step</label><input id="n_'+id+'" value="'+esc(f["Next Step"])+'"></div></div><label class="f">Notes</label><textarea id="o_'+id+'">'+esc(f.Notes)+'</textarea><div class="row" style="margin-top:10px"><button class="btn sm" onclick="saveFu(\''+id+'\')">Save</button><button class="btn sm alt" onclick="saveFu(\''+id+'\',1)">Save + log a contact today</button></div></div>'});
+return h}
+function saveFu(id,touch){var f={Status:$("s_"+id).value,"Assigned To":$("a_"+id).value,"Next Step":$("n_"+id).value,Notes:$("o_"+id).value};if(touch)f.touch=1;api("fbUpdateFu",[PW,id,f]).then(function(r){D.followups=D.followups.map(function(x){return x["FU ID"]===id?r:x});toast("Saved");draw()}).catch(function(e){toast(e.message)})}
+function addFu(){api("fbAddFu",[PW,{name:$("aN").value,phone:$("aP").value,email:$("aE").value,assigned:$("aA").value,help:$("aH").value}]).then(function(){toast("Added");load()}).catch(function(e){toast(e.message)})}
+function emailFu(){EM.aud="Follow-Up";EM.sel={};D.followups.filter(function(f){var s=f.Status||"New";return (FUF==="All"||(FUF==="Open"?/New|Contacted|In Progress/.test(s):s===FUF))&&/@/.test(f.Email||"")}).forEach(function(f){EM.sel[f["FU ID"]]=true});EM.tpl="Follow-up: How can we help?";go("email")}
+function responses(){
+var L=D.responses.filter(function(r){return RF==="All"||r.Type===RF}).slice().reverse();
+var h='<div class="card"><div class="row"><h2 style="margin:0">Responses</h2><span class="muted">'+D.responses.length+' total</span><span style="margin-left:auto"></span>'+["All","Attendee","Vendor","Presenter"].map(function(x){return '<button class="btn sm '+(RF===x?"":"alt")+'" onclick="RF=\''+x+'\';draw()">'+(x==="All"?x:x+"s")+'</button>'}).join(" ")+'</div></div>';
+if(!L.length)h+='<div class="card empty">No responses yet. Send the survey from the "Send Survey & Emails" tab, or share the links on the "Contacts & Links" tab.</div>';
+L.forEach(function(r){var n=Number(r["Overall (1-5)"])||0;h+='<div class="resp"><div class="row"><b>'+esc(r.Name||"Anonymous")+'</b>'+(r.Organization?' <span class="muted">'+esc(r.Organization)+'</span>':'')+'<span class="chip c-Contacted">'+esc(r.Type)+'</span><span class="st">'+"★★★★★".slice(0,n)+'<span style="color:#e3d6dd">'+"★★★★★".slice(0,5-n)+'</span></span><span class="muted" style="margin-left:auto">'+esc(r.Submitted)+'</span></div>'+
+(r["Experience (1-5)"]?'<p class="muted">Their experience: '+esc(r["Experience (1-5)"])+' / 5 · Come back in 2027: <b>'+esc(r["Come Back in 2027"]||"–")+'</b></p>':'')+
+q("Most helpful",r["Most Helpful"])+q("Could be better",r["Could Be Better"])+q("Topics for 2027",r["Topics for 2027"])+q("More",r["Experience Comments"])+(r.Testimonial?q("In their words"+(r["OK to Share"]==="Yes"?" (OK to share)":" (private)"),"“"+r.Testimonial+"”"):"")+(r["Wants Follow-Up"]==="Yes"?'<p><span class="chip c-New">Wants follow-up</span> '+esc(r["Help Needed"])+'</p>':'')+'</div>'});
+return h}
+function q(l,v){return v?'<p><b>'+esc(l)+':</b> '+esc(v)+'</p>':''}
+function audList(a){if(a==="Follow-Up")return D.followups.map(function(f){return {ID:f["FU ID"],Name:f.Name,Email:f.Email,note:f.Status}});var t=a==="Attendees"?"Attendee":a==="Vendors"?"Vendor":a==="Presenters"?"Presenter":"";return D.contacts.filter(function(c){return !t||c.Type===t}).map(function(c){return {ID:c.ID,Name:c.Name+(c.Organization?" · "+c.Organization:""),Email:c.Email,note:c["Responded On"]?"responded":c["Survey Sent"]?"sent "+String(c["Survey Sent"]).split(" ")[0]:"not sent"}})}
+function emailTab(){
+var L=audList(EM.aud),tp=D.templates.filter(function(t){return t.audience===EM.aud||t.audience==="All"||(EM.aud==="All"&&t.audience!=="Follow-Up")});
+var n=Object.keys(EM.sel).filter(function(k){return EM.sel[k]}).length;
+var h='<div class="grid2"><div class="card"><h2>1. Who gets it?</h2><div class="row">'+["Attendees","Vendors","Presenters","All","Follow-Up"].map(function(a){return '<button class="btn sm '+(EM.aud===a?"":"alt")+'" onclick="EM.aud=\''+a+'\';EM.sel={};EM.tpl=\'\';draw()">'+(a==="All"?"Everyone":a)+'</button>'}).join(" ")+'</div><div class="row" style="margin:12px 0 8px"><button class="btn sm alt" onclick="selWhere(\'notsent\')">Not sent yet</button><button class="btn sm alt" onclick="selWhere(\'noresp\')">Haven\'t responded</button><button class="btn sm alt" onclick="selWhere(\'all\')">All with email</button><button class="btn sm alt" onclick="EM.sel={};draw()">Clear</button></div><div class="recips">'+(L.length?L.map(function(r){var ok=/@/.test(r.Email||"");return '<label><input type="checkbox" '+(ok?"":"disabled ")+(EM.sel[r.ID]?"checked ":"")+'onchange="EM.sel[\''+r.ID+'\']=this.checked;$(\'cnt\').textContent=Object.values(EM.sel).filter(Boolean).length"><span><b>'+esc(r.Name)+'</b><br><span class="muted">'+(ok?esc(r.Email):"no email on file")+' · '+esc(r.note||"")+'</span></span></label>'}).join(""):'<p class="empty">No one in this group yet.</p>')+'</div><p class="muted"><b id="cnt">'+n+'</b> selected · '+D.quota+' emails left today</p></div>'+
+'<div class="card"><h2>2. Choose a message</h2><select id="tpl" onchange="EM.tpl=this.value;fillTpl()"><option value="">Choose a template…</option>'+tp.map(function(t){return '<option'+(t.name===EM.tpl?" selected":"")+'>'+esc(t.name)+'</option>'}).join("")+'</select><label class="f">Subject</label><input id="sub" value="'+esc(EM.subject)+'" oninput="EM.subject=this.value"><label class="f">Message</label><textarea id="body" style="min-height:230px" oninput="EM.body=this.value">'+esc(EM.body)+'</textarea><p class="muted">Fill-ins: {first} {name} {org} {event} {date} {phone}. Put {button} on its own line where the survey button should go.</p><div class="row"><button class="btn sm alt" onclick="preview()">👀 Preview</button><button class="btn sm alt" onclick="saveTpl()">💾 Save as template</button><button class="btn" onclick="send()">Send to <span id="cnt2">'+n+'</span> people</button></div></div></div><div class="card" id="pv" style="display:none"><h2>Preview</h2><p class="muted" id="pvTo"></p><iframe id="pvF"></iframe></div>';
+return h}
+function selWhere(w){EM.sel={};var src=EM.aud==="Follow-Up"?null:D.contacts;audList(EM.aud).forEach(function(r){if(!/@/.test(r.Email||""))return;if(w==="notsent"&&!/not sent/.test(r.note))return;if(w==="noresp"&&/responded/.test(r.note))return;EM.sel[r.ID]=true});draw()}
+function fillTpl(){var t=D.templates.filter(function(x){return x.name===EM.tpl})[0];if(!t)return;if(!EM.subject||EM._t!==EM.tpl){EM.subject=t.subject;EM.body=t.body;EM._t=EM.tpl}$("sub").value=EM.subject;$("body").value=EM.body}
+function ids(){return Object.keys(EM.sel).filter(function(k){return EM.sel[k]})}
+function preview(){var i=ids();if(!EM.subject){toast("Choose a template first");return}api("fbPreview",[PW,EM.aud==="All"?"Attendees":EM.aud,i[0]||(audList(EM.aud)[0]||{}).ID,EM.subject,EM.body]).then(function(p){$("pv").style.display="block";$("pvTo").textContent="To: "+(p.to||"(example)")+" · Subject: "+p.subject;$("pvF").srcdoc=p.html;$("pv").scrollIntoView({behavior:"smooth"})}).catch(function(e){toast(e.message)})}
+function send(){var i=ids();if(!i.length){toast("Choose at least one person");return}if(!EM.subject||!EM.body){toast("Add a subject and message");return}if(!confirm("Send this email to "+i.length+" people now?"))return;api("fbSend",[PW,EM.aud,i,EM.subject,EM.body]).then(function(r){toast("Sent "+r.sent+(r.skipped.length?" · skipped "+r.skipped.length:""));EM.sel={};load()}).catch(function(e){toast(e.message)})}
+function saveTpl(){var n=prompt("Template name",EM.tpl||"");if(!n)return;api("fbSaveTemplate",[PW,{name:n,audience:EM.aud,subject:EM.subject,body:EM.body}]).then(function(t){D.templates=t;EM.tpl=n;toast("Template saved");draw()}).catch(function(e){toast(e.message)})}
+function links(){
+var base=D.site+"survey.html";
+var h='<div class="card"><h2>Public survey links</h2><p class="muted">Anyone can use these. Share them on Facebook, in a text, or print them as a QR code.</p>'+[["Attendees","attendee"],["Vendors","vendor"],["Presenters","presenter"]].map(function(x,i){var u=base+"?type="+x[1];return '<label class="f">'+x[0]+'</label><div class="copy"><input id="pl'+i+'" readonly value="'+esc(u)+'"><button class="btn sm" onclick="cp(\'pl'+i+'\')">Copy</button><a class="btn sm alt" style="text-decoration:none" target="_blank" href="'+esc(u)+'">Open</a></div>'}).join("")+'</div>';
+h+='<div class="card"><div class="row"><h2 style="margin:0">Everyone we can survey</h2><span class="muted">'+D.contacts.length+' people · each has a personal link</span><button class="btn sm alt" style="margin-left:auto" onclick="$(\'addC\').style.display=\'block\'">+ Add someone</button></div><div id="addC" style="display:none" class="fu"><div class="g"><div><label class="f">Type</label><select id="cT"><option>Attendee</option><option>Vendor</option><option>Presenter</option></select></div><div><label class="f">Name</label><input id="cN"></div><div><label class="f">Organization</label><input id="cO"></div><div><label class="f">Email</label><input id="cE"></div><div><label class="f">Phone</label><input id="cP"></div></div><br><button class="btn sm" onclick="addC()">Save</button></div><table><tr><th>Name</th><th>Type</th><th>Email</th><th>Status</th><th>Personal link</th></tr>'+D.contacts.map(function(c){return '<tr><td><b>'+esc(c.Name)+'</b><br><span class="muted">'+esc(c.Organization)+'</span></td><td>'+esc(c.Type)+'</td><td><input id="e_'+c.ID+'" value="'+esc(c.Email)+'" placeholder="add email" onchange="saveC(\''+c.ID+'\')"></td><td>'+(c["Responded On"]?'<span class="chip c-Helped">Responded</span>':c["Survey Sent"]?'<span class="chip c-Contacted">Sent</span>':'<span class="chip c-No">Not sent</span>')+'</td><td><button class="btn sm alt" onclick="cpText(\''+esc(base+"?t="+c.Token)+'\')">Copy link</button></td></tr>'}).join("")+'</table></div>';
+return h}
+function cp(id){var e=$(id);e.select();cpText(e.value)}
+function cpText(t){(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){toast("Copied")}).catch(function(){prompt("Copy this link:",t)})}
+function saveC(id){api("fbUpdateContact",[PW,id,{Email:$("e_"+id).value}]).then(function(){toast("Email saved");D.contacts.forEach(function(c){if(c.ID===id)c.Email=$("e_"+id).value.trim().toLowerCase()})}).catch(function(e){toast(e.message)})}
+function addC(){api("fbAddContact",[PW,{type:$("cT").value,name:$("cN").value,org:$("cO").value,email:$("cE").value,phone:$("cP").value}]).then(function(){toast("Added");load()}).catch(function(e){toast(e.message)})}
+</script></body></html>
